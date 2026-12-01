@@ -1,4 +1,6 @@
-# 云桥司南 (Skybridge Sinan)
+# skybridge.com · 云桥司南官网
+
+[![Website CI](https://github.com/billlza/skybridge.com/actions/workflows/website-ci.yml/badge.svg?branch=main)](https://github.com/billlza/skybridge.com/actions/workflows/website-ci.yml)
 
 <div align="center">
   <img src="public/logo.png" alt="云桥司南 Logo" width="120" />
@@ -41,8 +43,8 @@
 
 ```bash
 # 1. 克隆仓库
-git clone <repository-url>
-cd yunqiao-sinan-source-code
+git clone https://github.com/billlza/skybridge.com.git
+cd skybridge.com
 
 # 2. 配置环境变量
 cp env.example .env

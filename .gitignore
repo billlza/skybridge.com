@@ -35,6 +35,7 @@ target/
 rust-backend/target/
 
 # Package manager
+.pnpm/
 .pnpm-store
 .vercel
 .env*.local

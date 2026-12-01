@@ -3,11 +3,11 @@ name: Website CI
 on:
   push:
     branches:
-      - official-website
+      - main
       - 'website/**'
   pull_request:
     branches:
-      - official-website
+      - main
   workflow_dispatch:
 
 permissions:

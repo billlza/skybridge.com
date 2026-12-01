@@ -33,8 +33,8 @@
 ### 1. 克隆仓库
 
 ```bash
-git clone <repository-url>
-cd yunqiao-sinan-source-code
+git clone https://github.com/billlza/skybridge.com.git
+cd skybridge.com
 ```
 
 ### 2. 配置环境变量

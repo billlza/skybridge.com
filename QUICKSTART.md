@@ -13,8 +13,8 @@
 
 1. **克隆代码**
    ```bash
-   git clone <repository-url>
-   cd yunqiao-sinan-source-code
+   git clone https://github.com/billlza/skybridge.com.git
+   cd skybridge.com
    ```
 
 2. **配置环境**
