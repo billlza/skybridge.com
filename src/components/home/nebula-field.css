@@ -1,0 +1,7 @@
+.nebula-field, .nebula-field .nebula-plate, .nebula-surface, .nebula-canvas { position: absolute; inset: 0; }
+.nebula-field { overflow: hidden; pointer-events: none; user-select: none; background: #080d15; }
+.nebula-field .nebula-plate, .nebula-canvas { display: block; width: 100%; height: 100%; }
+.nebula-field .nebula-plate { object-fit: cover; }
+.nebula-canvas { visibility: hidden; }
+.nebula-field[data-renderer="webgl"]:not([data-motion="paused"]) .nebula-canvas { visibility: visible; }
+.nebula-field[data-fades="true"] { mask-image: linear-gradient(to bottom, transparent, #000 12%, #000 88%, transparent); }

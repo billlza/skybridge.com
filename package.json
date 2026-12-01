@@ -8,6 +8,7 @@
     "build": "rm -rf node_modules/.vite-temp && tsc -b && vite build",
     "build:prod": "rm -rf node_modules/.vite-temp && tsc -b && BUILD_MODE=prod vite build",
     "lint": "eslint .",
+    "test:website": "node tests/website-ci.mjs",
     "preview": "vite preview",
     "install-deps": "pnpm install --prefer-offline",
     "clean": "rm -rf node_modules .pnpm-store && pnpm store prune"
@@ -77,6 +78,7 @@
     "eslint-plugin-react-hooks": "^7.0.1",
     "eslint-plugin-react-refresh": "^0.4.26",
     "globals": "^16.5.0",
+    "playwright": "1.65.1",
     "typescript": "~5.9.3",
     "typescript-eslint": "^8.57.0",
     "vite": "^7.3.1",

@@ -1,5 +1,5 @@
-import React, { Suspense, lazy } from 'react';
-import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
+import React, { Suspense, lazy, useLayoutEffect, useRef } from 'react';
+import { BrowserRouter as Router, Routes, Route, useLocation, useNavigationType } from 'react-router-dom';
 import { QueryClientProvider } from '@tanstack/react-query';
 import { queryClient } from './lib/queryClient';
 import { AuthProvider } from './contexts/AuthContext';
@@ -42,12 +42,28 @@ function RoutedBackground() {
   return <StarryBackground />;
 }
 
+function ScrollOnNavigation() {
+  const { pathname, hash, key } = useLocation();
+  const navigation = useNavigationType();
+  const previousPath = useRef(pathname);
+
+  useLayoutEffect(() => {
+    const opensPage = previousPath.current !== pathname || pathname === '/';
+    previousPath.current = pathname;
+    if (opensPage && navigation !== 'POP' && !hash) {
+      window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+    }
+  }, [pathname, hash, key, navigation]);
+  return null;
+}
+
 function App() {
   return (
     <ErrorBoundary>
       <QueryClientProvider client={queryClient}>
         <AuthProvider>
           <Router>
+            <ScrollOnNavigation />
             <div className="min-h-screen bg-black relative overflow-hidden">
               {/* Global background for non-home routes; the homepage owns its realtime cinematic field. */}
               <ErrorBoundary>
